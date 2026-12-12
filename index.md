@@ -7,6 +7,36 @@ title: Applied AI Engineer
 
 Applied AI engineer with 8 years in software and data engineering, including 5+ years on Azure. I build enterprise AI agents and the platforms that deploy them: self-service provisioning through pull requests, Entra ID access control, Teams distribution, and cost attribution. Hands-on in Python, TypeScript, LangGraph, Azure AI Foundry, Databricks, and Terraform, from architecture through production support.
 
+## About
+
+I'm based in Spain and open to global remote roles. I like the part of AI work that happens after the demo: access control, deployment, cost, and the details that decide whether people keep using an agent. Outside work I'm a big fan of electronic music, and I'd love to bring this kind of engineering to music tech.
+
+## Projects
+
+### MCP and agent portals with group-based access
+
+**Problem:** As MCP servers and Azure AI Foundry agents multiplied, people needed one place to find the ones they were allowed to use, without admins handing out access one by one.
+
+**What I built:** Two portals with Entra ID sign-in. Each user sees only the MCP servers and Azure AI Foundry projects and agents that their Entra groups allow. MCP servers are separated by environment, so development and production tools stay apart.
+
+**Stack:** Entra ID, Microsoft Graph, Azure AI Foundry, MCP
+
+### Self-service agent platform: one YAML, Azure or Databricks
+
+**Problem:** Every new RAG agent needed the same infrastructure, access setup and Teams rollout done by hand.
+
+**What I built:** Teams describe an agent in a YAML file and open a pull request. The pipeline runs Terraform plan, waits for an admin's approval, then applies. Each agent is installed in Teams for its intended Entra group only, and its Azure resources are tagged to the owning team for cost attribution. A single YAML setting switches the deployment between Azure and Databricks.
+
+**Stack:** Terraform, GitHub Actions, Azure AI Foundry, Azure AI Search, Azure Bot, Microsoft Graph, Databricks, LangGraph, Python
+
+### Streaming Kafka data into Databricks
+
+**Problem:** Analysts and agents needed Databricks tables that stayed current with event data arriving through Kafka.
+
+**What I built:** I wrote PySpark Structured Streaming consumers for Kafka (Confluent) and used Delta Live Tables to keep the tables up to date, while the team configured the connectors. On top of the data I built a Genie semantic layer so people can ask questions in plain language.
+
+**Stack:** Kafka (Confluent), PySpark Structured Streaming, Delta Live Tables, Databricks, Genie
+
 ## Experience
 
 ### Honda Racing Corporation (USA)
