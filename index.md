@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Barrett Yeretzian | Applied AI Engineer
+title: Applied AI Engineer
 ---
 
 [LinkedIn](https://www.linkedin.com/in/byeretzian) · [GitHub](https://github.com/byeretzian) · [Resume (PDF)](assets/Barrett_Yeretzian_Resume.pdf)
