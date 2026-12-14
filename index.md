@@ -11,7 +11,7 @@ Applied AI engineer with 8 years in software and data engineering. I build enter
 
 I'm from Los Angeles, and I speak Armenian natively and Spanish well. My favorite problems are the messy, half-defined ones. I work backwards until the answer is clear, then sketch it, build it, ship it, and keep watching it once it's live.
 
-I studied actuarial science and started my career in motorsport, turning wind tunnel and race data into aerodynamic models. Today I build AI agents and the platforms that run them. The thread through all of it is the same: working with data until I can trust what it says.
+I studied actuarial science and started my career in motorsport, working with wind tunnel and race data: building models and producing both standardized and bespoke statistical analysis and visualizations. Today I build AI agents and the platforms that run them. The thread through all of it is the same: working with data until I can trust what it says.
 
 I've worked from Yerevan, Armenia and from Spain, asynchronously with my team, and it's gone well. I intend to keep exploring, and it's how I want to keep working.
 
