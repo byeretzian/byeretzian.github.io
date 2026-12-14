@@ -32,6 +32,16 @@ I've lived in different parts of the world while working asynchronously with my 
 - Designed its central SQL database in Azure with EF Core Code First, and deployed the Docker services to Azure Container Apps and App Services through GitHub Actions with automated checks.
 - Built a Python library that cleans raw time-series event data and generates standard plots and statistics for engineers and internal customers.
 
+## Projects
+
+### [A RAG agent, and how I measured it](projects/rag-agent-evals/)
+
+A LangGraph agent that answers questions about the MusicBrainz docs with section-level citations, plus an evaluation harness: 34 hand-written questions, retrieval metrics, an LLM judge for faithfulness, and every config tracked in MLflow. The most useful finding: faithfulness isn't correctness. · [Code](https://github.com/byeretzian/rag-agent-evals)
+
+### [An MCP server for MusicBrainz](projects/musicbrainz-mcp/)
+
+Five read-only tools that let Claude look up artists, labels, discographies and tracklists, designed so the model uses them correctly: guidance in each tool description, error messages that say what to do next, a shared rate limiter, and paging. · [Code](https://github.com/byeretzian/musicbrainz-mcp)
+
 ## Skills
 
 - **AI & Agents:** LangGraph, LangChain, RAG, vector search, MCP servers, LLM tool calling, OpenAPI, Azure AI Foundry, Azure AI Search
