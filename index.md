@@ -9,11 +9,13 @@ Applied AI engineer with 8 years in software and data engineering. I build enter
 
 ## About
 
-I'm a Lebanese Armenian engineer from Los Angeles. My favorite problems are the messy, half-defined ones. I work backwards until the answer is clear, then sketch it, build it, ship it, and keep watching it once it's live.
+I'm a Lebanese Armenian engineer from Los Angeles. I speak Armenian natively and Spanish well. My favorite problems are the messy, half-defined ones. I work backwards until the answer is clear, then sketch it, build it, ship it, and keep watching it once it's live.
 
 I studied actuarial science and started my career in motorsport, turning wind tunnel and race data into aerodynamic models. Today I build AI agents and the platforms that run them. The thread through all of it is the same: working with data until I can trust what it says.
 
-I've worked from different parts of the world, asynchronously with my team, and it's gone well. It's how I want to keep working.
+I've worked from Yerevan, Armenia and from Spain, asynchronously with my team, and it's gone well. I intend to keep exploring, and it's how I want to keep working.
+
+Outside work, I'm a big house music fan, deep house especially, and the labels I keep coming back to are Defected, Solid Grooves and Three Six Zero Recordings. What keeps me hooked is the range, from slow, soulful grooves to tracks built for peak time, and the energy it carries everywhere I find it: through headphones, in a crowd, or blending tracks when I'm mixing. In LA that means everything from Sound Nightclub to underground events. It's also why my side projects keep coming back to music data. I like building things around a scene I care about.
 
 ## Experience
 
