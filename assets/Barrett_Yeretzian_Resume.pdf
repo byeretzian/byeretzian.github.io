@@ -31,7 +31,7 @@ endobj
 endobj
 4 0 obj
 <<
-/Length 6882
+/Length 6868
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -140,7 +140,7 @@ q
 q
 BT 1 0 0 1 5 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
 0 0 0 rg
-BT 1 0 0 1 13 19 Tm 1.5 0 Td /F3+0 9 Tf 14 TL (Wrote PySpark Structured Streaming consumers for Kafka \(Confluent\) and used Delta Live Tables to keep) Tj T* -1.5 0 Td (Databricks tables current; built a reusable C# cleaning library and a Genie semantic layer over the data.) Tj T* ET
+BT 1 0 0 1 13 19 Tm 1.5 0 Td /F3+0 9 Tf 14 TL (Wrote the pipelines that clean data from Delta Live Tables in Databricks, starting as Python notebooks and) Tj T* -1.5 0 Td (growing into a reusable C# cleaning library; built a Genie semantic layer over the data.) Tj T* ET
 Q
 Q
 q
@@ -402,17 +402,17 @@ xref
 0000000083 00000 n 
 0000000142 00000 n 
 0000000331 00000 n 
-0000007265 00000 n 
-0000007321 00000 n 
-0000007428 00000 n 
-0000008058 00000 n 
-0000008285 00000 n 
-0000016544 00000 n 
-0000017304 00000 n 
-0000017936 00000 n 
-0000018162 00000 n 
-0000025962 00000 n 
-0000026721 00000 n 
+0000007251 00000 n 
+0000007307 00000 n 
+0000007414 00000 n 
+0000008044 00000 n 
+0000008271 00000 n 
+0000016530 00000 n 
+0000017290 00000 n 
+0000017922 00000 n 
+0000018148 00000 n 
+0000025948 00000 n 
+0000026707 00000 n 
 trailer
 <<
 /Size 16
@@ -421,5 +421,5 @@ trailer
 /ID [ <15de403106019ea6377123c2a0749707> <15de403106019ea6377123c2a0749707> ]
 >>
 startxref
-27078
+27064
 %%EOF
