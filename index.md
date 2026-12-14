@@ -31,7 +31,7 @@ Outside work, I'm a big house music fan, deep house especially, and the labels I
 **Engineer I, Data Analytics** · Jan 2019 – Mar 2023
 
 - Replaced a file-based modeling workflow with a self-service Angular/Node.js app where domain engineers pick training data, features, and hyperparameters, train scikit-learn models, and save approved ones.
-- Designed its central SQL database in Azure with EF Core Code First, and deployed the Docker services to Azure Container Apps and App Services through GitHub Actions with automated checks.
+- Maintained its central SQL database in Azure with EF Core Code First, and deployed the Docker services to Azure Container Apps and App Services through GitHub Actions with automated checks.
 - Built a Python library that cleans raw time-series event data and generates standard plots and statistics for engineers and internal customers.
 
 ## Projects
