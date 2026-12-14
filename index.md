@@ -9,11 +9,11 @@ Applied AI engineer with 8 years in software and data engineering, including 5+ 
 
 ## About
 
-I'm a Lebanese Armenian engineer from Los Angeles. The work I enjoy most starts with a problem that's still a bit abstract. I work backwards from it to a solution, then draft it, design it, deploy it, and keep monitoring it once people depend on it.
+I'm Lebanese Armenian and from Los Angeles. I love taking a messy, half-defined problem and working backwards until there's a clear answer, then sketching it out, building it, shipping it, and keeping an eye on it once it's live.
 
-One thing I'm proud of is making asynchronous work actually work. I've lived and worked in different parts of the world while shipping with my team, and I want to keep working that way.
+I've lived in different parts of the world while working asynchronously with my team, and I'm proud of how well that's gone. It's how I want to keep working.
 
-Outside of work, I'm passionate about food, MMA, and electronic music.
+Away from the keyboard, you'll usually find me chasing good food, watching MMA, or listening to electronic music.
 
 ## Experience
 
