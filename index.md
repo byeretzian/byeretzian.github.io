@@ -9,11 +9,13 @@ Applied AI engineer with 8 years in software and data engineering. I build enter
 
 ## About
 
-I'm Lebanese Armenian and from Los Angeles. I love taking a messy, half-defined problem and working backwards until there's a clear answer, then sketching it out, building it, shipping it, and keeping an eye on it once it's live.
+I'm a Lebanese Armenian engineer from Los Angeles. I speak Armenian natively and Spanish well. My favorite problems are the messy, half-defined ones. I work backwards until the answer is clear, then sketch it, build it, ship it, and keep watching it once it's live.
 
-I studied actuarial science, then spent my early engineering years in motorsport, working with wind tunnel and race data and building aerodynamic models. Since then I've moved into building AI agents and the platforms that run them.
+I studied actuarial science and started my career in motorsport, turning wind tunnel and race data into aerodynamic models. Today I build AI agents and the platforms that run them. The thread through all of it is the same: working with data until I can trust what it says.
 
-I've lived in different parts of the world while working asynchronously with my team, and I'm proud of how well that's gone. It's how I want to keep working.
+I've worked from Yerevan, Armenia and from Spain, asynchronously with my team, and it's gone well. I intend to keep exploring, and it's how I want to keep working.
+
+Outside work, I'm a big house music fan, deep house especially, and the labels I keep coming back to are Defected, Solid Grooves and Three Six Zero Recordings. What keeps me hooked is the range, from slow, soulful grooves to tracks built for peak time, and the energy it carries everywhere I find it: through headphones, in a crowd, or blending tracks when I'm mixing. In LA that means everything from Sound Nightclub to underground events. It's also why my side projects keep coming back to music data. I like building things around a scene I care about.
 
 ## Experience
 
@@ -31,6 +33,16 @@ I've lived in different parts of the world while working asynchronously with my 
 - Replaced a file-based modeling workflow with a self-service Angular/Node.js app where domain engineers pick training data, features, and hyperparameters, train scikit-learn models, and save approved ones.
 - Designed its central SQL database in Azure with EF Core Code First, and deployed the Docker services to Azure Container Apps and App Services through GitHub Actions with automated checks.
 - Built a Python library that cleans raw time-series event data and generates standard plots and statistics for engineers and internal customers.
+
+## Projects
+
+### [A RAG agent, and how I measured it](projects/rag-agent-evals/) <small>· [Code](https://github.com/byeretzian/rag-agent-evals)</small>
+
+A LangGraph agent that answers questions about the MusicBrainz docs with section-level citations, plus an evaluation harness: 34 hand-written questions, retrieval metrics, an LLM judge for faithfulness, and every config tracked in MLflow. The most useful finding: faithfulness isn't correctness.
+
+### [An MCP server for MusicBrainz](projects/musicbrainz-mcp/) <small>· [Code](https://github.com/byeretzian/musicbrainz-mcp)</small>
+
+Five read-only tools that let Claude look up artists, labels, discographies and tracklists, designed so the model uses them correctly: guidance in each tool description, error messages that say what to do next, a shared rate limiter, and paging.
 
 ## Skills
 
