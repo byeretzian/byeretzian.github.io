@@ -7,6 +7,14 @@ title: Applied AI Engineer
 
 Applied AI engineer with 8 years in software and data engineering, including 5+ years on Azure. I build enterprise AI agents and the platforms that deploy them: self-service provisioning through pull requests, Entra ID access control, Teams distribution, and cost attribution. Hands-on in Python, TypeScript, LangGraph, Azure AI Foundry, Databricks, and Terraform, from architecture through production support.
 
+## About
+
+I'm a Lebanese Armenian engineer from Los Angeles. The work I enjoy most starts with a problem that's still a bit abstract. I work backwards from it to a solution, then draft it, design it, deploy it, and keep monitoring it once people depend on it.
+
+One thing I'm proud of is making asynchronous work actually work. I've lived and worked in different parts of the world while shipping with my team, and I want to keep working that way.
+
+Outside of work, I'm passionate about food, MMA, and electronic music.
+
 ## Experience
 
 ### Honda Racing Corporation (USA)
