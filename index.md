@@ -9,7 +9,7 @@ Applied AI engineer with 8 years in software and data engineering. I build enter
 
 ## About
 
-I'm a Lebanese Armenian engineer from Los Angeles. I speak Armenian natively and Spanish well. My favorite problems are the messy, half-defined ones. I work backwards until the answer is clear, then sketch it, build it, ship it, and keep watching it once it's live.
+I'm from Los Angeles, and I speak Armenian natively and Spanish well. My favorite problems are the messy, half-defined ones. I work backwards until the answer is clear, then sketch it, build it, ship it, and keep watching it once it's live.
 
 I studied actuarial science and started my career in motorsport, turning wind tunnel and race data into aerodynamic models. Today I build AI agents and the platforms that run them. The thread through all of it is the same: working with data until I can trust what it says.
 
