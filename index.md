@@ -25,6 +25,7 @@ I've lived in different parts of the world while working asynchronously with my 
 - Automated each agent's rollout: an Azure Bot installed in Teams via Microsoft Graph for the intended Entra ID group only, with each deployment's Azure resources tagged to the owning team for cost attribution.
 - Built MCP and agent portals with Entra ID sign-in that show users only the MCP servers and Azure AI Foundry agents their groups allow, with MCP servers separated by environment.
 - Built a human-in-the-loop LangGraph agent that drafts engineering test plans from historical reports and Genie NL-to-SQL; users refine the plan in chat, then edit it in a spreadsheet grid before committing.
+- Wrote PySpark Structured Streaming consumers for Kafka (Confluent) and used Delta Live Tables to keep Databricks tables current; built a reusable C# cleaning library and a Genie semantic layer over the data.
 
 **Engineer I, Data Analytics** · Jan 2019 – Mar 2023
 
