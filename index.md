@@ -11,9 +11,9 @@ Applied AI engineer with 8 years in software and data engineering, including 5+ 
 
 I'm Lebanese Armenian and from Los Angeles. I love taking a messy, half-defined problem and working backwards until there's a clear answer, then sketching it out, building it, shipping it, and keeping an eye on it once it's live.
 
-I've lived in different parts of the world while working asynchronously with my team, and I'm proud of how well that's gone. It's how I want to keep working.
+I studied actuarial science, then spent my early engineering years in motorsport, working with wind tunnel and race data and building aerodynamic models. Since then I've moved into building AI agents and the platforms that run them.
 
-Away from the keyboard, you'll usually find me chasing good food, watching MMA, or listening to electronic music.
+I've lived in different parts of the world while working asynchronously with my team, and I'm proud of how well that's gone. It's how I want to keep working.
 
 ## Experience
 
