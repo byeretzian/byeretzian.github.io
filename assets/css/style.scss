@@ -1,0 +1,21 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Dark mode
+html { color-scheme: dark; }
+body { background: #121417; color: #b4bac2; }
+h1, h2, h3, h4, h5, h6, strong, b, dt { color: #eceff3; }
+a { color: #6cb4ee; }
+a:hover, a:focus { color: #a3d0f5; }
+a small { color: #8a9099; }
+hr { background: #2a2f36; }
+blockquote { border-left-color: #2a2f36; color: #9aa1ab; }
+code, pre { background: #1c2026; color: #d6dae0; border-color: #2a2f36; }
+th, td { border-bottom-color: #2a2f36; }
+header ul { background: #1c2026; }
+header ul li + li + li { border-left-color: #2a2f36; }
+header ul a { color: #b4bac2; }
+header ul a:hover { color: #eceff3; }
+footer, small { color: #8a9099; }

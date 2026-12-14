@@ -1,7 +1,8 @@
 # Site settings
 author: Barrett Yeretzian
 title: Barrett Yeretzian
-logo: img/profile-pic.png
+description: Applied AI Engineer | Agentic Systems & AI Platforms
+logo: img/headshot.jpg
 email: barrettyeretzian@gmail.com
 copyright_name: Barrett Yeretzian
 baseurl: "" # the subpath of your site, e.g. /blog
