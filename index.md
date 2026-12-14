@@ -5,7 +5,7 @@ title: Applied AI Engineer
 
 [LinkedIn](https://www.linkedin.com/in/byeretzian) · [GitHub](https://github.com/byeretzian) · [Resume (PDF)](assets/Barrett_Yeretzian_Resume.pdf)
 
-Applied AI engineer with 8 years in software and data engineering, including 5+ years on Azure. I build enterprise AI agents and the platforms that deploy them: self-service provisioning through pull requests, Entra ID access control, Teams distribution, and cost attribution. Hands-on in Python, TypeScript, LangGraph, Azure AI Foundry, Databricks, and Terraform, from architecture through production support.
+Applied AI engineer with 8 years in software and data engineering. I build enterprise AI agents and the platforms that deploy them: self-service provisioning through pull requests, Entra ID access control, Teams distribution, and cost attribution. Hands-on in Python, TypeScript, LangGraph, Azure AI Foundry, Databricks, and Terraform, from architecture through production support.
 
 ## About
 
